@@ -1,0 +1,5 @@
+Transaction_ID,Date,Type,Amount,Account_ID,Bucket_ID,Category,Notes
+TXN_7b5198,2026-04-09,Expense,50.0,PLA2,PLB2,Food,
+TXN_445daf,2026-04-09,Expense,530.0,PLA4,PLB6,Fuel,
+TXN_0fc724,,Expense,-9000.0,PLA1,PLB1,Food,
+TXN_67b126,2026-03-18,Expense,-9000.0,PLA1,PLB1,Food,
